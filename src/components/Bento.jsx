@@ -198,8 +198,9 @@ const AboutBlock = () => (
     <p>
       I like building cool, scalable and efficient stuff.{" "}<br></br>
       <span className="text-zinc-400 text-2xl">
-        I'm currently in my final year studying, Computer Science at S.P.I.T.<br></br>
-        I build primarily with Flutter, React, Node and have extensive experience with Cloud Technologies such as AWS EC2, S3, CloudFront, SES, etc.
+        SDE working on the Consumer <a href="https://apps.apple.com/in/app/phonepe-secure-payments-app/id1170055821" target="_blank" rel="noopener noreferrer">iOS App</a> at PhonePe<br></br>
+        CS | Batch of 2025 | S.P.I.T<br></br>
+        I build primarily with Swift, Python, Node and have extensive experience with Cloud Technologies such as AWS EC2, S3, CloudFront, SES, etc.
       </span>
     </p>
   </Block>
